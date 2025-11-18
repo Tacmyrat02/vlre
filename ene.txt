@@ -1,0 +1,16 @@
+vless://a95ca2b3-0044-4fa1-8fcf-d0bac7287706@109.196.100.161:8443?type=tcp&headerType=http&security=none#%F0%9F%91%A8%E2%80%F0%9F%92%BbC_1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@109.196.100.161:8461#Канада🇨🇦_1
+
+
+
+
+vvless://a95ca2b3-0044-4fa1-8fcf-d0bac7287706@45.91.238.199:8443?type=tcp&headerType=http&security=none#unknown_2
+vss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@45.91.238.199:8461#Канада🇨🇦_2
+
+
+
+vvless://a95ca2b3-0044-4fa1-8fcf-d0bac7287706@85.193.91.138:8443?type=tcp&headerType=http&security=none#unknown_3
+svs://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@85.193.91.138:8461#Канада🇨🇦_3
+
+
+
